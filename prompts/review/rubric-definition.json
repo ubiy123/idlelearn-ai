@@ -1,0 +1,49 @@
+{
+  "version": "1.0",
+  "max_score": 100,
+  "dimensions": [
+    {
+      "id": "completeness",
+      "name": "完整性",
+      "weight": 0.20,
+      "max_score": 20,
+      "description": "是否覆盖了项目/问题要求的所有关键要点，无明显遗漏。"
+    },
+    {
+      "id": "logic",
+      "name": "逻辑性",
+      "weight": 0.25,
+      "max_score": 25,
+      "description": "论点、推理、结论之间的连贯性与严谨性，是否自圆其说。"
+    },
+    {
+      "id": "accuracy",
+      "name": "准确性",
+      "weight": 0.25,
+      "max_score": 25,
+      "description": "事实、数据、概念、公式是否正确，是否存在误导。"
+    },
+    {
+      "id": "depth",
+      "name": "深度",
+      "weight": 0.15,
+      "max_score": 15,
+      "description": "是否超越表面描述，展现独立思考、多角度分析或细节挖掘。"
+    },
+    {
+      "id": "expression",
+      "name": "表达性",
+      "weight": 0.10,
+      "max_score": 10,
+      "description": "语言是否清晰、简洁、结构化，是否使用适当的术语与格式。"
+    },
+    {
+      "id": "actionability",
+      "name": "可行性",
+      "weight": 0.05,
+      "max_score": 5,
+      "description": "对于项目：结论是否可落地、可验证。对于问答：是否能指导后续学习或实践。"
+    }
+  ],
+  "passing_score": 70
+}
